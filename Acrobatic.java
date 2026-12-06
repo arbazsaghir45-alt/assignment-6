@@ -1,0 +1,24 @@
+/**
+ * Class: CMSC203
+ * Assignment: 6
+ * Student: Arbaz Saghir
+ * Description: Represents a circus staff member.
+ * Platform/compiler: Java 21
+ */
+public class Acrobatic extends Person {
+    private String job;
+
+    /** Initializes a staff member using the Person constructor. */
+    public Acrobatic(String name, int age, int yearsWorked, String job) {
+        super(name, age, yearsWorked);
+        this.job = job;
+    }
+
+    public String getJob() { return job; }
+
+    @Override
+    public String toString() {
+        return String.format("Name: %s\nAge: %d\nYears Worked: %d\nJob: %s",
+                getName(), getAge(), getYearsWorked(), job);
+    }
+}
